@@ -10,27 +10,60 @@
 
 ## 👨‍💻 About Me
 
-Software Engineering graduate specializing in Data Science, with experience in building full-stack applications, mobile systems, and Machine Learning solutions.
+Software Engineering graduate specializing in Data Science, with hands-on experience in developing AI-powered systems, full-stack applications, mobile applications, and Machine Learning solutions.
 
-Currently expanding my knowledge through an **AI Engineering Program at The Hebrew University of Jerusalem**, focusing on Machine Learning, Deep Learning, NLP, Generative AI, LLMs, RAG, and AI Agents.
+Completed an **AI Engineering Program at The Hebrew University of Jerusalem**, with a focus on Machine Learning, Deep Learning, NLP, Generative AI, LLMs, RAG, and AI Agents.
+
+Passionate about building intelligent, data-driven applications that combine Artificial Intelligence with modern software engineering practices.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Programming:** Python, Java, C#, C++, C, JavaScript
+**Programming:** Python, Java, C#, C++, C, JavaScript, TypeScript
 
-**Full-Stack & Mobile:** React Native, Django, Node.js, HTML, CSS
+**Full-Stack & Mobile:** React, React Native, FastAPI, Django, Node.js, HTML, CSS
 
-**Databases & Backend:** Supabase, PostgreSQL, SQL Server, Oracle SQL
+**Databases & Data Engineering:** Supabase, PostgreSQL, SQL Server, Oracle SQL, DuckDB, SQLite, Parquet
 
-**AI & Data Science:** Scikit-learn, Pandas, NumPy, TensorFlow, Keras, PyTorch, NLP
+**AI & Machine Learning:** Scikit-learn, TensorFlow, Keras, PyTorch, Pandas, NumPy, NLP
 
-**Tools:** GitHub, Jenkins, Jira, Cursor, GitHub Copilot
+**Generative AI & LLMs:** OpenAI API, LangGraph, RAG, AI Agents, Embeddings, Vector Search
+
+**Optimization:** OR-Tools, Constraint Programming
+
+**Tools & DevOps:** Git, GitHub, Docker, Jenkins, Jira, VS Code, Cursor, GitHub Copilot, Claude Code, Codex
 
 ---
 
 ## 🚀 Selected Projects
+
+### 🌍 TravelMind 2.0
+
+**Adaptive AI Travel Planning System with Personalized Memory**
+
+An end-to-end AI-powered travel planning platform that combines personalized recommendations, AI agents, Retrieval-Augmented Generation (RAG), and itinerary optimization to create adaptive travel experiences.
+
+Developed as my final project in the AI Engineering Program at The Hebrew University of Jerusalem.
+
+**Key Features:**
+
+* Multi-agent AI assistant using LangGraph
+* Personalized recommendations and long-term user memory
+* RAG knowledge system with over 660,000 embeddings
+* Integrated dataset of over 1.3 million points of interest
+* Intelligent itinerary optimization using OR-Tools
+* Weather-aware itinerary adaptation
+* Multilingual AI assistance in English, Hebrew, and Russian
+* Visitor information retrieval from official sources
+
+**Evaluation:** Achieved 83.3% strict success across 60 multilingual AI assistant scenarios and passed all 24 evaluated safety and isolation checks.
+
+**Tech:** Python, FastAPI, React, TypeScript, LangGraph, OpenAI API, RAG, OR-Tools, Supabase, PostgreSQL, DuckDB, Parquet
+
+**Repository:** [TravelMind 2.0](https://github.com/ilanam1/TravelMind-2.0)
+
+---
 
 ### 🏙️ Smart Neighbors
 
@@ -95,12 +128,15 @@ Developed a web-based system for managing book rentals, purchases, and ratings, 
 ## 🎓 Education & Certifications
 
 **B.Sc. in Software Engineering – Data Science Track**
+
 Sami Shamoon College of Engineering
 
-**AI Engineering Program – In Progress**
+**AI Engineering Program – Completed**
+
 The Hebrew University of Jerusalem
 
 **NVIDIA – Fundamentals of Deep Learning**
+
 Certificate of Competency
 
 ---
